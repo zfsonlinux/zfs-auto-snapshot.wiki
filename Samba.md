@@ -10,6 +10,7 @@ Some changes need to be made to `zfs-auto-snapshot` first for proper snapshot na
 
     $ cd /usr/src (or wherever you want to build the .deb)
     $ git clone https://github.com/zfsonlinux/zfs-auto-snapshot.git
+    $ cd zfs-auto-snapshot
     $ git checkout leecallen
     $ git merge master
     $ editor src/zfs-auto-snapshot.sh (manually fix a conflict)
