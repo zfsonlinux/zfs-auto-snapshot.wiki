@@ -9,6 +9,7 @@ Get the code:
 
     $ cd /usr/src (or wherever you want to build the .deb)
     $ git clone https://github.com/zfsonlinux/zfs-auto-snapshot.git
+    $ cd zfs-auto-snapshot
 
 Optional: If you want to expose snapshots via Samba's [vfs_shadow_copy2](https://www.samba.org/samba/docs/man/manpages/vfs_shadow_copy2.8.html) to Windows users as *shadow copies* ([explained here](Samba)) you must merge this code first:
 
