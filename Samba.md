@@ -43,7 +43,8 @@ Then configure `smb.conf` by configuring your shares:
     [global]
         shadow: snapdir = .zfs/snapshot
         shadow: sort = desc
-        shadow: format = zfs-auto-snap_%Y-%m-%d-%H%M
+        # Specify snapshot name: frequent, hourly, daily... as desired
+        shadow: format = zfs-auto-snap_frequent-%Y-%m-%d-%H%M
 
     [myshare]
         path = /my/tank/data
