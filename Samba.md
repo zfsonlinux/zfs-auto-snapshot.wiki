@@ -1,10 +1,11 @@
 Make ZFS Snapshots work with Samba as Windows Shadow Copies
 ===========================================================
-<div class="alert alert-success">
-Update: Starting with **Samba 4.6.2** and higher, Samba can be made more permissive in snapshot names it accepts. For those versions it should be easier to only adjust Samba and **no longer necessary adjusting the snapshot names** themselves as explained below. (Cf. new Samba options `shadow:snapprefix` and `shadow:delimiter`.)
+<div class="alert alert-info">
+:warning: Update: Starting with Samba 4.6.2 and higher, Samba can be made more permissive in snapshot names it accepts. For those versions it should be easier to only adjust Samba and **no longer necessary adjusting the snapshot names** themselves as explained below. (Cf. new Samba options `shadow:snapprefix` and `shadow:delimiter`.)
 </div>
 
-You may expose snapshots to Windows users as *shadow copies* via Samba's [vfs_shadow_copy2](https://www.samba.org/samba/docs/man/manpages/vfs_shadow_copy2.8.html).
+
+* You may expose snapshots to Windows users as *shadow copies* via Samba's [vfs_shadow_copy2](https://www.samba.org/samba/docs/man/manpages/vfs_shadow_copy2.8.html).
 
 Install `zfs-auto-snapshot`
 ---------------------------
@@ -14,9 +15,8 @@ Some changes need to be made to `zfs-auto-snapshot` first for proper snapshot na
     $ cd /usr/src (or wherever you want to build the .deb)
     $ git clone https://github.com/zfsonlinux/zfs-auto-snapshot.git
     $ cd zfs-auto-snapshot
-    $ git checkout leecallen
-    $ git merge master
-    $ editor src/zfs-auto-snapshot.sh (manually fix a conflict)
+    $ git merge origin/leecallen
+    $ editor src/zfs-auto-snapshot.sh (manually fix some code conflicts and change `sh` to `bash` first line)
     $ git add .
     $ git commit -a
 
