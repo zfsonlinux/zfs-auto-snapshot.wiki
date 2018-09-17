@@ -13,9 +13,8 @@ Get the code:
 
 Optional: If you want to expose snapshots via Samba's [vfs_shadow_copy2](https://www.samba.org/samba/docs/man/manpages/vfs_shadow_copy2.8.html) to Windows users as *shadow copies* ([explained here](Samba)) you must merge this code first:
 
-    $ git checkout leecallen
-    $ git merge master
-    $ editor src/zfs-auto-snapshot.sh (manually fix a conflict)
+    $ git merge origin/leecallen
+    $ editor src/zfs-auto-snapshot.sh (manually fix some code conflicts and change `sh` to `bash` first line)
     $ git add .
     $ git commit -a
 
