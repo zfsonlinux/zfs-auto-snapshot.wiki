@@ -1,7 +1,7 @@
 Make ZFS Snapshots work with Samba as Windows Shadow Copies
 ===========================================================
 <div class="alert alert-info">
-:warning: Update: Starting with Samba 4.6.2 and higher, Samba can be made more permissive in snapshot names it accepts. For those versions it should be easier to only adjust Samba and **no longer necessary adjusting the snapshot names** themselves as explained below. (Cf. new Samba options `shadow:snapprefix` and `shadow:delimiter`.) Try the following:
+:warning: Update: Starting with Samba 4.5.0 and higher, Samba can be made more permissive in snapshot names it accepts. For those versions it should be easier to only adjust Samba and **no longer necessary adjusting the snapshot names** themselves as explained below. (Cf. new Samba options `shadow:snapprefix` and `shadow:delimiter`.) Try the following:
 
 ```
    vfs objects = shadow_copy2
